@@ -34,3 +34,6 @@ for(i = 0; i < NaviButtons.length; i++){
         dansc.onmouseout= () => {
     danscsound.pause();
   }
+          dansc.onclick= () => {
+    danscsound.pause();
+  }

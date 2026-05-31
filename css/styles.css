@@ -364,6 +364,9 @@ overflow: hidden;
   --listIMG: none;
   list-style-image: var(--listIMG);
 }
+li{
+  break-inside: avoid;
+}
 .fav{
  list-style-image: url(/assets/common/list-star.gif);
  font-weight: bolder;
