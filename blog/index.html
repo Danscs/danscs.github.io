@@ -19,7 +19,7 @@ lang="es">
   <a href="/index.html" id="Logo"><img src="/assets/common/Logo1.png" alt="Logo"></a>
 </div>
 <nav>
-  <a href="/index.html""><button class="NaviButton">inicio</button></a>
+  <a href="/index.html"><button class="NaviButton">inicio</button></a>
 </nav>
 
   </header>
@@ -32,54 +32,45 @@ lang="es">
               <tr>
               <th class="menu_fecha">Fecha</th>
               <th class="menu_titulo">titulo</th>
-              <th class="menu_titulo">tags</th>
+              <th class="menu_tags">tags</th>
               </tr>
             </thead>
             <tbody>
               <tr class="blog_entrada">
                 <td class="menu_fecha">Abr 5, 2020</td>
-                <td class="menu_titulo">
-                  <a href="#blog_4">A falta de propósito escribiré deliberadamente</a>
-                  </td>
-                <td class="menu_tags">#personal #poesia</td>
+                <td class="menu_titulo"><a class="tab" onclick="openTab(event, 'blog_4')"id="defaultOpen">A falta de propósito escribiré deliberadamente</a></td>
+                <td class="menu_tags">#diario #poesia</td>
               </tr>
               <tr class="blog_entrada">
                 <td class="menu_fecha">Jul 26, 2018</td>
-                <td class="menu_titulo">
-                  <a href="#blog_3">La carta que no mandé + Para volver a estar conmigo.</a>
-                  </td>
-                <td class="menu_tags">#personal #poesia</td>
+                <td class="menu_titulo"><a class="tab" onclick="openTab(event, 'blog_3')">La carta que no mandé + Para volver a estar conmigo</a></td>
+                <td class="menu_tags">#poesia</td>
               </tr>
               <tr class="blog_entrada">
                 <td class="menu_fecha">May 10, 2018</td>
-                <td class="menu_titulo">
-                  <a href="#blog_2">Hacia dentro.</a>
-                  </td>
-                <td class="menu_tags">#personal #poesia</td>
+                <td class="menu_titulo"><a class="tab" onclick="openTab(event, 'blog_2')">Hacia dentro.</a></td>
+                <td class="menu_tags">#poesia</td>
               </tr>
               <tr class="blog_entrada">
                 <td class="menu_fecha">Abr 22, 2018</td>
-                <td class="menu_titulo">
-                  <a href="#blog_1">El por qué</a>
-                  </td>
-                <td class="menu_tags">#personal</td>
+                <td class="menu_titulo"><a class="tab" onclick="openTab(event, 'blog_1')">El por qué</a></td>
+                <td class="menu_tags">#diario</td>
               </tr>
             </tbody>
           </table>
         </div>
 </div>
-        <div class="contentbox" style="text-align: center;">
-<h2 style="max-width:400px; margin: 10px auto;">Música para escuchar mientras lees mi blog</h2>
-            <iframe style="border-radius: 20px;" width="80%" height="200" src="https://www.youtube.com/embed/3obG_kBaEqw?si=pnfPz5UxjFP91nBD&amp;controls=" title="YouTube video player" frameborder="" encrypted-media; gyroscope;></iframe>
-        </div>
+        <nav>
+          <a href="https://status.cafe/users/dansc" class="tag"><img src="assets/pngkey.com-notebook-paper-png-118751.png"><span>Mini Blog</span></a>
+          <a class="tag" onclick="openTag(event, 'diario')"><img src="assets/pngkey.com-notebook-paper-png-118751.png"><span>Dario</span> </a>
+          <a class="tag" onclick="openTag(event, 'poesia')"><img src="assets/pngkey.com-notebook-paper-png-118751.png"><span>Poesia</span> </a>
+        </nav>
   </section>
 <div class="notebook-box" id="main">
-      <section class="blog_post" id="blog_4"> 
-      <div class="blog_header"><h1>A falta de propósito escribiré deliberadamente</h1>
-      <h3>April 05, 2020</h3></div>
+      <section class="blog_post diario poesia" id="blog_4"> 
+      <div class="blog_header"><h3>April 05, 2020</h3><h1>A falta de propósito escribiré deliberadamente</h1></div>
         <div class="blog_content">
-          <div class="centertext">
-          <p>A falta de propósito escribiré deliberadamente.<br>
+          <p style="text-align: center;">A falta de propósito escribiré deliberadamente.<br>
 A falta de emoción contemplaré del mismo modo el cielo<br>
 A falta de amor buscaré el apoyo inexistente de mi pasado<br>
 A falta de sueños trataré la vida como si fuera infinita<br>
@@ -87,17 +78,17 @@ A falta de amigos me recostaré junto a mi mente y le hablaré del fin.<br>
 Porque todo lo que faltaba está presente, y lo que tenía en manos ya se esfumó.<br>
 ¿No está el mundo lleno de espacios vacíos?<br>
 Creo que soy uno de ellos.</p>
-<p>A falta de certeza terminaré esta oración.</p>
+<p style="text-align: center;">A falta de certeza terminaré esta oración.</p>
 <p style="text-align: right;">Diciembre 2014</p>
-<img src="assets/afaltadecerteza.png" alt=""></div>
+<p style="text-align: center;"><img src="assets/afaltadecerteza.png" alt=""></p>
+
 <p>Ya tiene mucho tiempo que escribí este texto, sin embargo siempre vuelve a mi esa sensación, ese pensar y sentir, es algo que cada cierto tiempo renueva su vigencia y vuelvo a entrar en un estado de entumecimiento emocional. Se siente como estar viviendo a medias, como si algo faltara. Por otro lado no es un existir que cause dolor o pena, realmente solo es estar por estar...<br>
 De cualquier manera puede que solo sea una consecuencia más del encierro.</p>
 
       </div>   
     </section>
-      <section class="blog_post" id="blog_3"> 
-      <div class="blog_header"><h1>La carta que no mandé + Para volver a estar conmigo.</h1>
-      <h3>July 26, 2018</h3></div>
+      <section class="blog_post poesia" id="blog_3"> 
+      <div class="blog_header"> <h3>July 26, 2018</h3><h1>La carta que no mandé + Para volver a estar conmigo.</h1></div>
         <div class="blog_content">
         <p><small>Nota: Estos son dos textos que en algún momento temí publicar, significaron mucho para mi, en ellos deposité muchas emociones. Ya pasó tiempo y, si bien sigo recuperándome de ello, creo que es sano dejarlo ir.<br>Por otro lado, quería comentar que todos los textos que publico, no están pensados para ser "artísticos", son en realidad para mi una clase de diario y una forma de terapia que decido compartir.</small></p>
         <p>Me acostumbraste. Tú lo dijiste.<br>Como si fuera un colgante de tu cuello, de esos que no te quitas, que sólo se enredan más en ti. Me tomaste de mi punto más débil, de mi auto-instalada cadena. Fuiste cruel, vil, egoista.<br>Fuiste cruel de maneras que no pensaste y que hasta ahora no has entendido, que quizá no llegues a entender. Pues sólo en mi complejidad logré verlas y abrazarlas, odiarlas, y odiarte. Quererte.</p>
@@ -127,9 +118,8 @@ Para volver a estar conmigo.</p>
   <p></p>
       </div>   
     </section>
-    <section class="blog_post" id="blog_2"> 
-      <div class="blog_header"><h1>Hacia dentro.</h1>
-      <h3>May 10, 2018</h3></div>
+    <section class="blog_post poesia" id="blog_2"> 
+      <div class="blog_header"><h3>May 10, 2018</h3><h1>Hacia dentro.</h1></div>
         <div class="blog_content">
         <p>Tantas capas, tantos personajes y tantas mentiras. Todas se disuelven cuando veo hacia dentro.<br>Aunque sea apenas de reojo, aunque sea un solo pensamiento, una sola sensación, lo peor es ver el interior, toparme frente a frente con el espejo, donde ni siquiera a mi me veo.</p>
         <p>No hay nada.</p>
@@ -137,31 +127,29 @@ Para volver a estar conmigo.</p>
 
         <p>No sé qué hay, pero creo en el hecho de que estoy ahí, es el hilo que me mantiene.</p>
         <p>Y no siento nada, no quiero reír, ni llorar; no quiero moverme ni respirar.<br>Es el vacío lo que hay hacia dentro.</p>
-        <div class="centertext">
-        <p><i>Mis manos se desplazan,<br>
+        <p style="text-align: center;"><i>Mis manos se desplazan,<br>
 Y mis nervios se disipan<br>
 Me consumo.<br>
 Y ya no queda nada,<br>
 Nada de mi cuerpo<br>
 Pero todo de mi ser.
 </i></p>
-        </div>
+
       </div>   
     </section>
-    <section class="blog_post" id="blog_1"> 
-      <div class="blog_header"><h1>El por qué</h1>
-      <h3>Abr 22,2018</h3></div>
+    <section class="blog_post diario" id="blog_1"> 
+      <div class="blog_header">      <h3>Abr 22,2018</h3><h1>El por qué</h1></div>
         <div class="blog_content">
-        <p>Si bien las palabras no son mi fuerte, son algo que he guardado desde hace mucho. Mis palabras son torpes, mal acomodadas, poco prudentes. Y no es mi habilidad para escribir lo que las hace ser tan "fuera de lugar", si no mi poca capacidad para expresar lo que hay dentro.</p>
-        <p>Soy una persona hermética que quiere conectar consigo misma.</p>
-        <p style="line-height: 0;">Quiero intentar encontrarme aquí.</p>
-        <div class="centertext"><img src="assets/piteru.png">
-        <p style="line-height: 0;">No hay un por qué.</p>
-        <p>Lo que si hay es una fuente de palabras que nunca quisieron salir. </p>
-        <p>Hasta hoy.</p>
-        <img src="assets/danscpic.png">
-        <p>(Yep. That's me.)</p>
-        </div>
+        <p>Si bien las palabras no son mi fuerte, son algo que he guardado desde hace mucho. Mis palabras son torpes, mal acomodadas, poco prudentes. Y no es mi habilidad para escribir lo que las hace ser tan "fuera de lugar", si no mi poca capacidad para expresar lo que hay dentro.
+        <br>Soy una persona hermética que quiere conectar consigo misma.</br>
+        <br style="line-height: 0;">Quiero intentar encontrarme aquí.</br></p>
+<p style="text-align: center;"><img src="assets/piteru.png"></p>
+        <p style="text-align: center;">No hay un por qué.
+        <br>Lo que si hay es una fuente de palabras que nunca quisieron salir. </br></p>
+        <p style="text-align: center;">Hasta hoy.<br>
+        <p style="text-align: center;"><img src="assets/danscpic.png"><br>
+        (Yep. That's me.)</p>
+        
       </div>
     </section>
   </div>
@@ -173,4 +161,38 @@ Pero todo de mi ser.
 </main>
 
 </body>
+<!-- ======SCRIPTSSS======-->
+ <script>
+function openTab(evt, TabName) {
+  var i, tabcontent, tablinks;
+  tabcontent = document.getElementsByClassName("blog_post");
+  for (i = 0; i < tabcontent.length; i++) {
+    tabcontent[i].style.display = "none";
+  }
+  tablinks = document.getElementsByClassName("tab");
+  for (i = 0; i < tablinks.length; i++) {
+    tablinks[i].className = tablinks[i].className.replace(" active", "");
+    
+  }
+  document.getElementById(TabName).style.display = "block";
+  evt.currentTarget.className += " active";
+  
+}
+function openTag(evt, TagName) {
+  var i, allposts, tagcontent;
+  allposts = document.getElementsByClassName("blog_post");
+  for (i = 0; i < allposts.length; i++) {
+    allposts[i].style.display = "none";
+  }
+
+  tagcontent= document.getElementsByClassName(TagName);
+  for (i = 0; i < tagcontent.length; i++) {
+    tagcontent[i].style.display = "block";
+  }
+ 
+}
+
+// Get the element with id="defaultOpen" and click on it
+document.getElementById("defaultOpen").click();
+</script>
 </html>

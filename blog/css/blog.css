@@ -52,11 +52,7 @@ b{ text-shadow: none ;}
 #main{
 flex:2;
 }
-#left{
-  position: -webkit-sticky;
-  position: sticky;
-  top: 10%;
-}
+
 /* TABLA*/
 
 .blog_menu{
@@ -87,6 +83,7 @@ flex:2;
 /* contenido */
 .blog_post{
   margin:1em;
+  margin-bottom: 3em;
   border-bottom: 3px solid var(--basic);
   border-bottom-style:dotted ;
 }
@@ -97,9 +94,8 @@ flex:2;
 .blog_header{
 padding-left:3em;
 display:flex;
-gap:10px;
-justify-content: space-between;
-align-items: flex-end;
+flex-direction: column;
+
 }
 .blog_header h1,h3{
   display:inline
@@ -112,10 +108,24 @@ align-items: flex-end;
 .blog_content p{
   font-size: 1.1em;
 }
-.centertext{
-  text-align: center;
+.tag {
+ position:relative;
+ max-height: 200px;
+transition: 0.4s ease-in-out;
+}
+.tag:hover{
+  translate: 0 -50px;
 }
 
+.tag img{
+  width:100%;
+  filter: drop-shadow(3px 0px 3px rgba(1, 3, 19, 0.4));
+}
+.tag span{
+  position:absolute;
+  top: 50%;
+  left: 50%;
+}
 @media (max-width: 600px){
   .blog_post{
     margin:0.5em;

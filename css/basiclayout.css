@@ -60,6 +60,7 @@ nav{
 /*sections*/
 .section{
 flex: 1;
+text-align: center;
 }
 
 /* =====middle section end */

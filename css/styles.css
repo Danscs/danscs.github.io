@@ -334,7 +334,7 @@ overflow: hidden;
   padding:0;
 }
 .contentbox img{
-  max-height: 300px;
+max-height: 600px ;
   max-width: 100%;
 }
 /*========END-BOXES==========*/

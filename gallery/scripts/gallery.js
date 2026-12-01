@@ -63,8 +63,8 @@ function viewPhoto(photo) {
     al.html.viewerImg.src = ""; // Clear photo so it does not appear to lag
     al.html.viewerImg.src = al.selectedPhoto.href;
     al.html.viewer.style.display = "";
-    al.html.viewerPrev.style.display = "";
-    al.html.viewerNext.style.display = "";
-    if (al.selectedPhoto.parentElement.previousElementSibling == undefined) al.html.viewerPrev.style.display = "none";
-    if (al.selectedPhoto.parentElement.nextElementSibling == undefined) al.html.viewerNext.style.display = "none";
+    al.html.viewerPrev.style.opacity = "1";
+    al.html.viewerNext.style.opacity = "1";
+    if (al.selectedPhoto.parentElement.previousElementSibling == undefined) al.html.viewerPrev.style.opacity = "0.3";
+    if (al.selectedPhoto.parentElement.nextElementSibling == undefined) al.html.viewerNext.style.opacity = "0.3";
 }

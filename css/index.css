@@ -66,10 +66,10 @@ text-align: center;
 #SideL{
 flex: 1.5 ;
 min-width: 250px;
-text-align: center;
 }
 #SideR{
 flex: 1 ;
+
 
 min-width: 200px;
 }
@@ -87,7 +87,8 @@ padding:5px;
 }
 
 #intropic{
- object-fit: contain; 
+ object-fit: contain;
+ max-height: 300px;
  
 }
 #intropic:hover{

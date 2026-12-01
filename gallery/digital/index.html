@@ -7,9 +7,11 @@ lang="es">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Artist, ">
     <title>Its Dansc!</title>
+    <link rel="stylesheet" href="https://unpkg.com/7.css/dist/gui/window.css">
     <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="../css/innergallery.css">
 
-    <link href="../css/innergallery.css" rel="stylesheet">
+    
 </head>
 
 <body>
@@ -36,12 +38,23 @@ lang="es">
   <a href="2024-2025.html">&raquo;</a>
 </div>
 <section>
-  <div class="paper-box">
-    <div class="brush"><img src="../assets/images/brush1.png"><h1 style=" margin: 0px 20px;"> 2026 </h1><img src="../assets/images/brush2.png"></div>
-    <section class="photos">
-    <p>No he dibujado nada aún...</p>
-    </section>
+  <div class="window active">
+  <div class="title-bar">
+    <div class="title-bar-text">>2026</div>
+    <div class="title-bar-controls">
+      <button aria-label="Minimize"></button>
+      <button aria-label="Maximize"></button>
+      <button aria-label="Close"></button>
     </div>
+  </div>
+  <div class="window-body">
+        <section class="photos">
+    <figure><a href="images/2026/betetor.jpg" target="_blank"><img src="images/2026/betetor.jpg" alt=""></a></figure>
+    <figure><a href="images/2026/cumpleanos.png" target="_blank"><img src="images/2026/cumpleanos.png" alt=""></a></figure>
+    <figure><a href="images/2026/room.jpg" target="_blank"><img src="images/2026/room.jpg" alt=""></a></figure>
+    </section>
+  </div>
+</div>
 </section>
 <div class="pagination">
 
@@ -58,6 +71,6 @@ lang="es">
 </footer>
 </main>
 <audio autoplay loop></audio>
-<script src="../scripts/gallery.js"></script>
+<script src="../scripts/gallery-digital.js"></script>
 </body>
 </html>
