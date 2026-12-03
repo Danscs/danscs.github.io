@@ -22,7 +22,7 @@ h4{ font-size: 1.5em;}
 h5{ font-size: 1.3em;  text-shadow: 1px 1px 3px var(--basic);}
 
 #container{
-  max-width: 1600px;
+  max-width: 1400px;
 }
 .Biglist{
   font-size:1.5em;
@@ -134,7 +134,7 @@ label{
 }
 /* footer section end*/
 /* responsive layout*/
-@media (max-width: 900px){
+@media (max-width: 600px){
 
 #languagepopup {
     width: 80%;

@@ -21,9 +21,7 @@ h2{ font-size: 2em; text-shadow: -2px -1px 0 var(--dark), -2px 0px 0 var(--dark)
 h3{ font-size: 2em;   text-shadow: 1px 1px 3px var(--basic);  }
 h4{ font-size: 1.5em;}
 h5{ font-size: 1.3em;  text-shadow: 1px 1px 3px var(--basic);}
-*{
-  box-sizing: border-box;
-}
+
 #container {
   display: flex;
   flex-direction: column;
@@ -31,7 +29,8 @@ h5{ font-size: 1.3em;  text-shadow: 1px 1px 3px var(--basic);}
   margin: auto;
   width: 100%;
   height: content;
-  max-width: 1600px;
+  max-width: 1400px;
+ text-align: center;
   
 }
 header{
@@ -65,16 +64,7 @@ nav{
     margin-bottom:40px;
 }
 
-#container{
-    text-align: center;
-  max-width: 1600px;
-}
 
-header,
-body > section,
-footer {
-    padding: 5px;
-}
 
 .innernav{
     display: flex;
@@ -98,12 +88,10 @@ footer {
     justify-content: center;
     align-items: flex-start;
     flex-wrap: wrap;
-    margin: 20px;
 }
 
 .photos figure {
     margin: 10px;
-    max-width: min-content;
 }
 
 .photos img {
@@ -145,9 +133,9 @@ filter: drop-shadow(0px 2px 2px rgba(1, 5, 41, 0.7));
 }
 
 .pagination a {
-border-radius: 20px;
+border-radius: 15px;
   color: var(--pop);
-  padding: 8px 16px;
+  padding: 1px 6px;
   text-decoration: none;
 
   transition: background-color .3s;
@@ -163,19 +151,26 @@ border-radius: 20px;
 /* Add a grey background color on mouse-over */
 .pagination a:hover:not(.active) {background-color: var(--basic);}
 
-
+.notice{
+    filter: drop-shadow(0px 5px 3px rgba(1, 3, 19, 0.4));
+    text-align: center;
+}
+.notice img{
+  width:90%;
+  height:auto;
+  max-width:fit-content;
+}
+.textbubble{
+  padding:0.5em;
+  background-color: var(--secondary);
+  border-radius: 2em;
+  max-width: 700px;
+  margin: 0 auto;
+}
 /* Mobile Styling */
 
-@media (max-width: 800px) {
-    body {
-        padding: 10px;
-    }
+@media (max-width: 600px) {
 
-    .photos figure {
-        width: 95%;
-        
-        max-width: unset;
-    }
 
     .photos img {
         width: 100%;
@@ -184,7 +179,6 @@ border-radius: 20px;
     #title{
         order: +1;
     }
-
 }
 
 /* Styling for JavaScript viewer (if enabled) */
@@ -239,5 +233,5 @@ border-radius: 20px;
     padding-left:1em;
 }
 .window{
-margin:2em;
+margin-bottom:2em;
 }

@@ -126,6 +126,7 @@ transition: 0.4s ease-in-out;
   top: 50%;
   left: 50%;
 }
+
 @media (max-width: 600px){
   .blog_post{
     margin:0.5em;
@@ -138,12 +139,7 @@ transition: 0.4s ease-in-out;
   flex-direction: column;
 }
 
-}
-
-@media (max-width: 900px){
 #left{
-  position:static;
-  top: 0;
+  overflow: hidden;
 }
-
 }
