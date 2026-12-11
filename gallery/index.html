@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Artist, ">
     <title>Its Dansc!</title>
+    <link rel="stylesheet" href="/css/language.css">
     <link rel="stylesheet" href="/css/styles.css">
     <link rel="stylesheet" href="css/gallery.css">
 
@@ -13,20 +14,27 @@
 
 <body>
 <div id="container">
+      <div class="languagemenu" style="text-align: right;">
+  <input type="radio" id="ESP1" name="language1" onclick="SetEsp()">
+  <label for="ESP">Español</label>
+  <input type="radio" id="ENG1" name="language1" onclick="SetEng()">
+  <label for="ENG">English</label>
+</div>
 <header>
-      <a href="/index.html" id="logo"> <img src="/assets/common/Logo1.png" alt="logo"></a><div><h1>Galería</h1></div>
+  
+      <a href="/index.html" id="logo"> <img src="/assets/common/Logo1.png" alt="logo"></a><div><h1 class="esp" style="margin:0;">Galería</h1><h1 class="eng" style="margin:0;">Gallery</h1></div>
 </header>
 <main>
   <nav>
                 <div id="buttonbox">
-        <a  href="digital/" class="gallerybutton" id="ilustracion"> <h2>Ilustración digital</h2></a>
+        <a  href="digital/" class="gallerybutton" id="ilustracion"><h2 class="esp">Ilustración digital</h2><h2 class="eng">Digital Illustration</h2></a>
         <a href="" class="gallerybutton" id="sketch"><h2>Sketchbook</h2></a>
-        <a href="" class="gallerybutton" id="foto"><h2>Fotografía</h2></a>
+        <a href="" class="gallerybutton" id="foto"><h2 class="esp">Fotografía</h2><h2 class="eng">Photography</h2></a>
         <a href="" class="gallerybutton" id="journal"><h2>Scrapbook</h2></a>
     </div>
   </nav>
         <div class="carrousel">
-          <h2 style="line-height: 3;">Imágenes destacadas</h2>
+          <h2 class="esp" style="line-height: 3;">Imágenes Destacadas</h2><h2 class="eng" style="line-height: 3;">Featured Images</h2>
     <input type="radio" name="slider" id="item-1" checked>
     <input type="radio" name="slider" id="item-2">
     <input type="radio" name="slider" id="item-3">
@@ -47,20 +55,20 @@
         <label class="song-info" id="song-info-1">
           <div class="title">"Cara"</div>
           <div class="subtitle">2025</div>
-          <div class="subtitle">Fotografía intervenida</div>
+          <div class="subtitle"><span class="esp">Fotografía intervenida</span><span class="eng">Photographic intervention</span></div>
             
         </label>
         <label class="song-info" id="song-info-2">
           <div class="title">"Goyo"</div>
           <div class="subtitle">2024</div>
-          <div class="subtitle">Ilustración digital</div>
+          <div class="subtitle"><span class="esp">Ilustración digital</span><span class="eng">Digital Illustration</span></div>
             
 
         </label>
         <label class="song-info" id="song-info-3">
-          <div class="title">"Thundercracker y Buster"</div>
+          <div class="title">"Thundercracker & Buster"</div>
           <div class="subtitle">2020</div>
-          <div class="subtitle">Ilustración digital</div>
+          <div class="subtitle"><span class="esp">Ilustración digital</span><span class="eng">Digital Illustration</span></div>
         </label>
       </div>
     </div>
@@ -72,8 +80,6 @@
     <div style="background-color: var(--darker);"><p style="line-height: 2em; color: var(--pop)">©2026 DANSC. All rights reserved.</p></div>
 </footer>
 </div>
+<script src="/scripts/language.js"></script>
 </body>
-
-
-
 </html>

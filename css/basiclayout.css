@@ -16,11 +16,8 @@
 /* =========header section */
 header{
   display: flex;
-  justify-content: space-evenly;
-  align-content: space-around;
-  flex-flow: row wrap;
-  position:relative;
-  
+  flex-direction: column;
+  align-items: center;
 }
 nav{
   display: flex;
@@ -31,17 +28,6 @@ nav{
 
 }
 
-.Logo{
-
-
-  max-height: 17vh;
-
-}
-.Logo img{
-  width:100%;
-   display: block;
-   margin: auto;
-}
 /* =====header section end */
 
 /* ======middle section*/

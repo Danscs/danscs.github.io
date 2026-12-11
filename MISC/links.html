@@ -6,6 +6,7 @@ lang="es">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Artist, ">
     <title>Its Dansc!</title>
+    <link rel="stylesheet" href="/css/language.css">
     <link rel="stylesheet" href="/css/styles.css">
     <link rel="stylesheet" href="/css/basiclayout.css">
     <link rel="stylesheet" href="css/links.css">
@@ -19,65 +20,76 @@ lang="es">
   <a href="/index.html" id="Logo"><img src="/assets/common/Logo1.png" alt="Logo"></a>
 </div>
 <nav>
-  <a href="javascript:history.back()"><button class="NaviButton">regresar</button></a>
+  <a href="javascript:history.back()"><button class="NaviButton"><span class="esp">regresar</span><span class="eng">Go back</span></button></a>
 </nav>
-
+<div class="languagemenu" style="background-color: var(--darker);">
+  <input type="radio" id="ESP1" name="language1" onclick="SetEsp()">
+  <label for="ESP">Español</label>
+  <input type="radio" id="ENG1" name="language1" onclick="SetEng()">
+  <label for="ENG">English</label>
+</div>
   </header>
 <div id="middlecontainer"> 
 <section class="section" id="Main">
     <div class="box"> 
         <div class="title-box"> <h1>links</h1></div>
-        <div class="contentbox" style="text-align: center;"> <p ">Esta es una recopilacion de sitios web que me parecen interesantes :3 No puedo asegurar que todos los links funcionen siempre.</p><p>Muchos de los sitios están en inglés, trataré de compartir sitios en español también </p></div>
+        <div class="contentbox esp" style="text-align: center;" ><p>Esta es una recopilacion de sitios web que me parecen interesantes :3 No puedo asegurar que todos los links funcionen siempre (siuno esta caido hazme saber xfis ;-;)</p><p>Muchos de los sitios están en inglés, trataré de compartir sitios en español también </p></div>
+        <div class="contentbox eng" style="text-align: center;" ><p>This is a collection of websites that I find interesting :3 I can't assure that all links work all the time (if a link is broken pls let me know ;-;)</p></div>
         <div class="subtitle-box"> <h3>Fun stuff :3</h3></div>
          <div class="contentbox">
-          <p><a href="https://ynoproject.net" target="_blank"><b>Yume Nikki Online Project</b></a> - Yume Nikki (y sus fangames) pero MMO >:3</p>
-          <p><a href="https://www.neopets.com/home/" target="_blank"><b>Neopets</b></a> - ¿Cómo que no conoces Neopets? Es mi infancia jsjs</p>
-          <p><a href="https://www.beepbox.co" target="_blank"><b>BoomBox</b></a> - Una herramienta para crear música, muy fácil y divertida!</p>
+          <p><a href="https://ynoproject.net" target="_blank"><b>Yume Nikki Online Project</b></a><span class="esp"> - Yume Nikki (y sus fangames) pero MMO >:3</span><span class="eng"> - Yume Nikki (and its fangames) but MMO >:3</span></p>
+          <p><a href="https://www.neopets.com/home/" target="_blank"><b>Neopets</b></a><span class="esp"> - ¿Cómo que no conoces Neopets? Es mi infancia jsjs</span><span class="eng"> - What do you mean you don't know Neopets? it's my childhood heh</span></p>
+          <p><a href="https://www.beepbox.co" target="_blank"><b>BoomBox</b></a><span class="esp"> - Una herramienta para crear música, muy fácil y divertida!</span><span class="eng"> - Fun and easy tool to make music!</span></p>
         </div>
-          <div class="subtitle-box"> <h3>Recopilatorios</h3></div>
+          <div class="subtitle-box"><h3 class="esp">Recopilatorios</h3><h3 class="eng">Compilations</h3></div>
          <div class="contentbox">
-          <p><a href="https://kiwifoto.com" target="_blank"><b>Christopher Taylor</b></a> - Fotografía de vida salvaje </p>
-          <p><a href="https://tsuru-bird.net" target="_blank"><b>tsuru-bird.net</b></a> - Fotografía de vida salvaje </p>
-          <p><a href="https://annas-archive.pk" target="_blank"><b>Anna's Archive</b></a> - Biblioteca libre :)</p>
-          <p><a href="https://archive.org/details/magazine_rack" target="_blank"><b>Revistas en Internet Archive</b></a> - Las revistas creo que son de las cosas más cool que hay. Lástima que el internet mató su popularidad...</p>
-          <p><a href="https://downloads.khinsider.com" target="_blank"><b>khinsider/video game music</b></a> - Música de videojuegos para escuchar en linea y/o descargar :3</p>
+          <p><a href="https://kiwifoto.com" target="_blank"><b>Christopher Taylor</b></a><span class="esp"> - Fotografía de vida salvaje</span><span class="eng"> - Wildlife photography</span></p>
+          <p><a href="https://tsuru-bird.net" target="_blank"><b>tsuru-bird.net</b></a><span class="esp"> - Fotografía de vida salvaje</span><span class="eng"> - Wildlife photography</span></p>
+          <p><a href="https://annas-archive.pk" target="_blank"><b>Anna's Archive</b></a><span class="esp"> - Biblioteca libre :) </span><span class="eng"> - Open library :)</span></p>
+          <p><a href="https://archive.org/details/magazine_rack" target="_blank"><b>Internet Archive's Magazine Rack</b></a><span class="esp"> - Revistas! Amo las revistas</span><span class="eng"> - I love magazines! </span></p>
 
         </div>
-        <div class="subtitle-box"> <h3>Recursos</h3></div>
+        <div class="subtitle-box"><h3 class="esp">Recursos</h3><h3 class="eng">Resources</h3></div>
          <div class="contentbox">
            <h5>Gráficos</h5>
           <ul class="MediumList">
-          <li><a href="https://gifcities.org" target="_blank"><b>gifcities</b></a> - Gifs...</li>
-          <li><a href="https://99gifshop.neocities.org/" target="_blank"><b>99 Gif Shop</b></a> - Mas gifs...</li>
-          <li><a href="https://www.3dgifmaker.com" target="_blank"><b>3d Gif Maker</b></a> - Generador y editor de gifs</li>
-          <li><a href="https://www.spriters-resource.com" target="_blank"><b>The Spriters Resource</b></a> - Sprites de juegos</li>
-          <li><a href="https://projectpokemon.org/home/docs/spriteindex_148/3d-models-generation-1-pok%C3%A9mon-r90/" target="_blank"><b>Project Pokemon</b></a> - Sprites de pokemon</li>
-          <li><a href="https://the-l0bster.itch.io/seamless-background-generator" target="_blank"><b>Seamless pattern generator</b></a> - Animación de patrones para fondos :3</li>
-          <li><a href="https://jasminnie.weebly.com" target="_blank"><b>Jasminnie</b></a> Muchos recursos graficos</li>
+          <li><a href="https://gifcities.org" target="_blank"><b>gifcities</b></a></li>
+          <li><a href="https://99gifshop.neocities.org/" target="_blank"><b>99 Gif Shop</b></a></li>
+          <li><b><a href="https://www.3dgifmaker.com" target="_blank">3d Gif Maker</a></b><span class="esp"> - Generador y editor de gifs</span><span class="eng"> - Gif generator and editor</span></li>
+          <li><a href="https://www.spriters-resource.com" target="_blank"><b>The Spriters Resource</b></a><span class="esp"> - Sprites de juegos</span><span class="eng"> - Videogame sprites</span></li>
+          <li><a href="https://projectpokemon.org/home/docs/spriteindex_148/3d-models-generation-1-pok%C3%A9mon-r90/" target="_blank"><b>Project Pokemon</b></a><span class="esp"> - Sprites de Pokemon</span><span class="eng"> - Pokemon sprites</span></li>
+          <li><a href="https://the-l0bster.itch.io/seamless-background-generator" target="_blank"><b>Seamless pattern generator</b></a><span class="esp"> - Generador de patrones para fondos</span></li>
+          <li><a href="https://jasminnie.weebly.com/materials.html" target="_blank"><b>Jasminnie</b></a><span class="esp"> - Pixeles, fondos, cursores y más</span><span class="eng"> - Pixels, backgrounds, cursors and more</span></li>
           
           </ul>
           <h5>Desarrollo web</h5>
           <ul class="MediumList">
-          <li><a href="https://www.cssportal.com" target="_blank"><b>CSS Portal</b></a> - Generadores, recursos y herramientas de CSS</li>
-          <li><a href="https://fontenddev.com" target="_blank"><b>FONT END DEV</b></a> - Fuentes pixel</li>
-          <li><a href="https://www.html-code-generator.com" target="_blank"><b>HTML Code Generator</b></a> - Generador de codigo HTML y otras cosas. </li>
-          <li><a href="https://iframe.chat" target="_blank"><b>Chattable</b></a> - Crea un chat para tu sitio web :D  </li>
-          <li><a href="https://counter.fc2.com/es/" target="_blank"><b>FC2COunter</b></a> - Contadores de visitas y otras cosas para tu sitio web :3</li>
-          <li><a href="https://designfreaks.net" target="_blank"><b>Design freaks</b></a> - Diseños pre hechos, graficos, plantillas y muchas cosas más!</li>
-          <li><a href="https://scripted.neocities.org" target="_blank"><b>scripted</b></a> - Recursos, imagenes y codigos para tu sitio web</li>
+          <li><a href="https://www.cssportal.com" target="_blank"><b>CSS Portal</b></a><span class="esp"> - Generadores, recursos y herramientas de CSS</span><span class="eng"> - CSS generators, resources and tools</span></li>
+          <li><a href="https://fontenddev.com" target="_blank"><b>FONT END DEV</b></a><span class="esp"> - Fuentes pixel</span><span class="eng"> - Pixel fonts</span></li>
+          <li><a href="https://www.html-code-generator.com" target="_blank"><b>HTML Code Generator</b></a><span class="esp"> - Generador de codigo HTML y otras cosas.</span></li>
+          <li><a href="https://iframe.chat" target="_blank"><b>Chattable</b></a><span class="esp"> - Crea un chat para tu sitio web :D</span><span class="eng"> - Create a chat for your website :D</span></li>
+          <li><a href="https://counter.fc2.com/es/" target="_blank"><b>FC2COunter</b></a><span class="esp"> - Contadores de visitas y otras cosas</span><span class="eng"> - Visitor counters and other things</span></li>
+          <li><a href="https://designfreaks.net" target="_blank"><b>Design freaks</b></a><span class="esp"> - Diseños pre hechos, graficos, plantillas y muchas cosas más!</span><span class="eng"> - Pre-made designs, graphics, templates and much more!</span></li>
+          <li><a href="https://scripted.neocities.org" target="_blank"><b>scripted</b></a><span class="esp"> - Recursos, imagenes y codigos para tu sitio web</span><span class="eng">Resources, images and code snippets for your website</span></li>
           
           </ul>
-          <h5>Audio</h5>
+          <h5>MISC</h5>
           <ul class="MediumList"></ul>
-          <li><a href="https://sounds.spriters-resource.com" target="_blank"><b>The Spriters Resource</b></a> - Audio de juegos</li>
+          <li><a href="https://downloads.khinsider.com" target="_blank"><b>KHinsider/video game music</b></a><span class="esp"> - Música de videojuegos para escuchar en linea y/o descargar :3</span></li>
           
         </ul>
         </div>
     </div>
   </section>
     <section class="section" id="SideR">
-    <div class="box">
-        <div class="title-box"><h2>Sitios cool!</h2></div>
+<div class="box">
+        <div class="title-box"><h2><img src="../assets/common/list-star.gif"> <span class="esp">Amiwos</span><span class="eng">Fwends</span> <img src="../assets/common/list-star.gif"></h2></div>
+        <div class="contentbox" style="text-align: center; padding-top:1em;">
+                    <a href="https://zntznt.com/" target="_blank"><img src="assets/zntbutton2.gif" /></a> 
+        </div>
+</div>
+<div class="box">
+        <div class="title-box"><h2 class="esp">Sitios cool!</h2><h2 class="eng">Cool sites!</h2></div>
         <div class="contentbox" style="text-align: center;">
           <p><b></b></p>
           <a href="https://vivirinart.neocities.org/" target="_blank"><img src="https://vivirinart.neocities.org/webbutton88x31.png" alt="My button" /></a>      
@@ -93,10 +105,12 @@ lang="es">
           <a href="https://cloudlandco.com"><img src="https://cloudlandco.com/assets/imgs/buttons/cloudlandbtn.gif"></a>
           <a href="https://petrapixel.neocities.org/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/petracoding/petrapixel.neocities.org@latest/public/assets/img/linkback.gif" alt="petrapixel"></a>
           <a href="https://lanbotto.neocities.org" target="_blank"><img src="assets/buttonLan.gif"></a>
-          <a href="https://mazapandust.com" target="_blank"><img src="assets/mazcomic.gif"></a>
-          <a target="_blank" href="https://espy.world/"><img src="https://espy.world/img/button.gif" style="image-rendering: pixelated"/></a>
+          <a href="https://adiosmazzy.com/home" target="_blank"><img src="assets/mazcomic.gif"></a>
+          <a href="https://espy.world/" target="_blank"><img src="https://espy.world/img/button.gif" style="image-rendering: pixelated"/></a>
+          <a href="https://skeliana.neocities.org/" target="_blank"><img src="assets/skel.gif" style="image-rendering: pixelated"/></a>
         </div>
 </div>
+
   </section>
   </div> 
   <footer> 
@@ -104,6 +118,6 @@ lang="es">
     
   </footer>
 </main>
-
+<script src="/scripts/language.js"></script>
 </body>
 </html>

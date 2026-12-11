@@ -40,8 +40,10 @@ body{
   background-image: var(--BGimg);
   background-color: var(--darker);
   cursor: var(--cursornormal), auto;
+}
 
-  font-size: 1em;
+label{
+    color: var(--basic);
 }
 
 img {
@@ -69,7 +71,6 @@ text-decoration-color: currentColor;
 
 h1, h2,h3{
   font-family: var(--header-font);
-  margin: 0;
 }
 h1 {
   text-transform: uppercase;
@@ -77,13 +78,12 @@ h1 {
  
 }
 h2{
-  font-weight: normal;
+
   color: var(--hyperpop);
 
 }
  h3{
 
-  font-weight: normal;
   font-family: var(--header-font); 
   text-transform: uppercase;
   color:var(--darker);
@@ -91,18 +91,15 @@ h2{
  }
 
 h4{
-  margin:0;
   color: var(--darker)
 }
 h5{
-  margin:0.5em;
   color: var(--dark);
 
 }
 
 b{
   color: var(--dark);
-  font-weight:bold;
   text-shadow: -1px 0px 0 var(--pop), 0px -1px 0 var(--pop), 0px 0px 0 var(--pop), 0px 1px 0 var(--pop), 1px 0px 0 var(--pop);
 }
 mark {
@@ -120,22 +117,21 @@ button{
   font-family: var(--header-font); 
   text-transform: uppercase;
   width:181px;
-  height:49px;
   text-align: center;
+  transform: scale(0.9);
   color: var(--darker);
   text-shadow: -1px 0px 0 var(--pop), 0px -1px 0 var(--pop), 0px 0px 0 var(--pop), 0px 1px 0 var(--pop), 1px 0px 0 var(--pop);
   background: rgba(186, 233, 133, 0.7);
   transition: all 500ms;
   position: relative;
   overflow: hidden;
-  outline: 2px solid var(--pop);
   --backimage: none;
 }
 
 .NaviButton:hover {
   text-shadow: none;
   color: rgba(41, 192, 159, 0);
-  transform: scale(1.1);
+  transform: scale(1);
   outline: 2px solid var(--darker);
 }
 
@@ -249,12 +245,11 @@ overflow: hidden;
 /*Main deisgn*/
 .box{
   border: 2px solid var(--darker);
-  border-radius: 1em 1em 0.5em 0.5em;
+  border-radius: 0.5em;
   overflow: hidden;
   position:relative;
-  margin-bottom:10px;
-  padding-bottom: 5px;
-  background: linear-gradient(0deg,rgba(236, 242, 247, 0.90) 60%, rgba(240, 255, 250, 0.5) 100%);
+  margin-bottom:5px;
+  background: linear-gradient(0deg,rgba(236, 242, 247, 0.90) 60%, rgba(240, 255, 250, 0.6) 100%);
   box-shadow: 0 4px 10px rgba(28, 2, 43, 0.7);
 }
 .title-box{
@@ -263,16 +258,16 @@ overflow: hidden;
   text-align: center;
 
 }
-
+.title-box h1,h2,h3{
+  margin:2px;
+}
 .subtitle-box{
-  margin-left:auto;
-  margin-right:0;
-  padding: 0px 20px;
-  width: 80%;
+  margin-left:10%;
+  padding-right: 10%;
   border-radius: 50px 0px 0px 50px;
   background-image: linear-gradient(to bottom, 
   var(--secondary) 10%, rgba(106, 121, 131, 0.3) 50%, var(--hyperpop) 100%);
-  text-align: left;
+
 }
 
 /*Cajas papeleria*/

@@ -6,6 +6,7 @@ lang="es">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Artist, ">
     <title>Its Dansc!</title>
+    <link rel="stylesheet" href="/css/language.css">
     <link rel="stylesheet" href="/css/styles.css">
     <link rel="stylesheet" href="/css/basiclayout.css">
     <link rel="stylesheet" href="css/blog.css">
@@ -19,9 +20,14 @@ lang="es">
   <a href="/index.html" id="Logo"><img src="/assets/common/Logo1.png" alt="Logo"></a>
 </div>
 <nav>
-  <a href="/index.html"><button class="NaviButton">inicio</button></a>
+  <a href="/index.html"><button class="NaviButton"><span class="esp">Regresar</span><span class="eng">Go back</span></button></a>
 </nav>
-
+          <div class="languagemenu">
+  <input type="radio" id="ESP1" name="language1" onclick="SetEsp()">
+  <label for="ESP">Español</label>
+  <input type="radio" id="ENG1" name="language1" onclick="SetEng()">
+  <label for="ENG">English</label>
+</div>
   </header>
 <div id="middlecontainer">
 <section class="section" id="left">
@@ -30,8 +36,8 @@ lang="es">
           <table class="blog_menu">
             <thead>
               <tr>
-              <th class="menu_fecha">Fecha</th>
-              <th class="menu_titulo">titulo</th>
+              <th class="menu_fecha"><span class="esp">Fecha</span><span class="eng">Date</span></th>
+              <th class="menu_titulo"><span class="esp">título</span><span class="eng">title</span></th>
               <th class="menu_tags">tags</th>
               </tr>
             </thead>
@@ -39,31 +45,31 @@ lang="es">
               <tr class="blog_entrada">
                 <td class="menu_fecha">Abr 5, 2020</td>
                 <td class="menu_titulo"><a class="tab" onclick="openTab(event, 'blog_4')"id="defaultOpen">A falta de propósito escribiré deliberadamente</a></td>
-                <td class="menu_tags">#diario #poesia</td>
+                <td class="menu_tags"><span class="esp">#diario #poesia</span><span class="eng">#diary #poetry</span></td>
               </tr>
               <tr class="blog_entrada">
                 <td class="menu_fecha">Jul 26, 2018</td>
                 <td class="menu_titulo"><a class="tab" onclick="openTab(event, 'blog_3')">La carta que no mandé + Para volver a estar conmigo</a></td>
-                <td class="menu_tags">#poesia</td>
+                <td class="menu_tags"><span class="esp">#poesia</span><span class="eng">#poetry</span></td>
               </tr>
               <tr class="blog_entrada">
                 <td class="menu_fecha">May 10, 2018</td>
                 <td class="menu_titulo"><a class="tab" onclick="openTab(event, 'blog_2')">Hacia dentro.</a></td>
-                <td class="menu_tags">#poesia</td>
+                <td class="menu_tags"><span class="esp">#poesia</span><span class="eng">#poetry</span></td>
               </tr>
               <tr class="blog_entrada">
                 <td class="menu_fecha">Abr 22, 2018</td>
                 <td class="menu_titulo"><a class="tab" onclick="openTab(event, 'blog_1')">El por qué</a></td>
-                <td class="menu_tags">#diario</td>
+                <td class="menu_tags"><span class="esp">#diario</span><span class="eng">#diary</span></td>
               </tr>
             </tbody>
           </table>
         </div>
 </div>
         <nav>
-          <a href="https://status.cafe/users/dansc" class="tag"><img src="assets/pngkey.com-notebook-paper-png-118751.png"><span>Mini Blog</span></a>
-          <a class="tag" onclick="openTag(event, 'diario')"><img src="assets/pngkey.com-notebook-paper-png-118751.png"><span>Dario</span> </a>
-          <a class="tag" onclick="openTag(event, 'poesia')"><img src="assets/pngkey.com-notebook-paper-png-118751.png"><span>Poesia</span> </a>
+          <a href="https://status.cafe/users/dansc" class="tag"><img src="assets/pngkey.com-notebook-paper-png-118751.png"><span class="esp">Notas<br>(status.cafe)</span><span class="eng">Notes<br>(status.cafe)</span></a>
+          <a class="tag" onclick="openTag(event, 'diario')"><img src="assets/journal3.png"><span class="esp">#Diario</span><span class="eng">#Diary</span></a>
+          <a class="tag" onclick="openTag(event, 'poesia')"><img src="assets/journal1.png"><span class="esp">#Poesía</span><span class="eng">#Poetry</span></a>
         </nav>
   </section>
 <div class="notebook-box" id="main">
@@ -195,4 +201,5 @@ function openTag(evt, TagName) {
 // Get the element with id="defaultOpen" and click on it
 document.getElementById("defaultOpen").click();
 </script>
+<script src="/scripts/language.js"></script>
 </html>
