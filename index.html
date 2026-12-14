@@ -16,6 +16,7 @@
 
 
 <body>
+  <div class="snow" aria-hidden="true"></div>
 <audio id="click-sound">
 	<source src="assets/audio/ring.mp3"></source>
 	<source src="assets/audio/ring.ogg"></source>
@@ -48,7 +49,7 @@
   <section class="section" id="SideL">
   <div class="box">
     <div class="title-box"><h1><img src="assets/images/spinningcd.gif" alt="disc" style="height: 30px;">Hey!<img src="assets/images/spinningcd.gif" alt="disc" style="height: 30px;"></h1></div>
-    <img id="intropic" src="assets/images/danscd.png" alt="DANSC">
+    <img id="intropic" src="assets/images/crima.gif" alt="DANSC">
     <div class="contentbox esp">
       <h4>Binvenido a <b>drosteffect.net</b>!</h4>
       <p>Mi nombre es <a href="about/"><b>DANSC</b></a><img src="assets/images/rexpo.gif"></p>
@@ -197,5 +198,53 @@
 
 }
 </script>
+/* crimaaa Javascript*/
+    <script>
+      // Inspired by Zachary Johnson's 2009 snowfall script:
+      // https://www.zachstronaut.com/posts/2009/12/21/happy-xmas-winternet.html
+
+      const snow = document.querySelector(".snow");
+      const flakes = ["❄", "❅", "❆"];
+
+      function createSnow() {
+        snow.innerHTML = "";
+
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+          return;
+        }
+
+        const mobile = window.innerWidth <= 600;
+        const amount = mobile ? 25 : 60;
+
+        for (let i = 0; i < amount; i++) {
+          const flake = document.createElement("span");
+
+          flake.className = "snowflake";
+
+          flake.textContent = flakes[Math.floor(Math.random() * flakes.length)];
+
+          const size = mobile ? 8 + Math.random() * 22 : 10 + Math.random() * 45;
+
+          const speed = 8 + Math.random() * 15;
+
+          flake.style.left = Math.random() * 100 + "%";
+          flake.style.fontSize = size + "px";
+          flake.style.opacity = 0.3 + Math.random() * 0.6;
+          flake.style.animationDuration = speed + "s";
+          flake.style.animationDelay = -Math.random() * speed + "s";
+
+          snow.appendChild(flake);
+        }
+      }
+
+      createSnow();
+
+      const screenSize = window.matchMedia("(max-width: 600px)");
+      screenSize.addEventListener("change", createSnow);
+
+      const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+      motion.addEventListener("change", createSnow);
+    </script>
+
 </body>
 </html>

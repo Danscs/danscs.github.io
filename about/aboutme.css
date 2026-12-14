@@ -63,10 +63,8 @@ header img{
 .tab{
 display:block;
 writing-mode: sideways-lr;
-margin:  2em 1em;
+margin:  1em 0em;
 margin-right: 0;
-padding: 10px 5px;
-padding-right: 5px;
 border-radius: 50% 0px 0px 5px;
 transition: 0.3s ease-in-out;
 background-color: rgba(186, 233, 133, 0.7);
@@ -75,16 +73,16 @@ border: 2px solid var(--pop);
 z-index: -1000;
 }
 .tab:hover{
-translate:0;
+translate:2px;
 }
 nav{
   display:block;
-  min-width:4em;
   position: -webkit-sticky;
   align-self: flex-start;
   position: sticky;
   overflow: hidden;
   top: 0; /* required */
+
 }
 
 .paper-box{

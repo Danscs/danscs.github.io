@@ -87,7 +87,7 @@ padding:5px;
  
 }
 #intropic:hover{
-    content: url(/assets/images/dansch.png);
+    content: url(/assets/images/danscd.png);
 }
 
 /* =====middle section end */
@@ -155,3 +155,48 @@ text-transform: uppercase;
 #statuscafe-content {
     margin: 0 0.5em 0em 0.5em;
 }
+
+/*  crimaaaaa*/
+   .snow {
+        position: fixed;
+        inset: 0;
+        overflow: hidden;
+        pointer-events: none;
+        user-select: none;
+        z-index: 9999;
+      }
+
+      .snowflake {
+        position: absolute;
+        top: -100px;
+        color: #fafbf8;
+        font-family: Arial, sans-serif;
+        line-height: 1;
+        text-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
+        animation: snowfall linear infinite;
+        will-change: transform;
+      }
+
+      @keyframes snowfall {
+        0% {
+          transform: translate3d(0, 0, 0) rotate(0deg);
+        }
+
+        50% {
+          transform: translate3d(30px, calc(50vh + 100px), 0) rotate(180deg);
+        }
+
+        100% {
+          transform: translate3d(-20px, calc(100vh + 200px), 0) rotate(360deg);
+        }
+      }
+      
+       @media (prefers-reduced-motion: reduce) {
+        .snow {
+          display: none;
+        }
+
+        .snowflake {
+          animation: none;
+        }
+      }
